@@ -1,0 +1,82 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Struktur body */
+body {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background-color: #7fc8f8;
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Navigasi */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8b400;
+  padding: 15px 20px;
+}
+
+.logo {
+  background-color: #f77f00;
+  padding: 10px 20px;
+  color: white;
+  font-weight: bold;
+}
+
+.menu a {
+  color: white;
+  background-color: #d62828;
+  text-decoration: none;
+  margin-left: 10px;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+.menu a:hover {
+  background-color: #9d0208;
+}
+
+/* Main content */
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+  padding: 20px;
+  background-color: #fefae0;
+}
+
+article {
+  background-color: #90be6d;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+aside {
+  background-color: #577590;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: #003049;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
